@@ -1,0 +1,15 @@
+.header {
+    text-align: center;
+    padding: 24px 16px;
+}
+.header-title {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 800;
+}
+.header-balance {
+    margin-top: 12px;
+    font-size: 32px;
+    font-weight: 800;
+    color: #1db954;
+}

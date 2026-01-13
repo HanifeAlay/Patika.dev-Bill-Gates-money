@@ -1,0 +1,44 @@
+# Spend Bill Gates' Money 💸
+
+Bu proje, Patika.dev Frontend Development eğitimi kapsamında geliştirilmiş,
+React ve Redux Toolkit kullanılarak hazırlanmış bir uygulamadır.
+
+Uygulamanın amacı, Bill Gates'in hayali olarak sahip olduğu
+**100.000.000.000 $** bakiyeyi, belirlenen ürünleri satın alarak harcamaktır.
+
+---
+
+## 🚀 Özellikler
+
+- Başlangıç bakiyesi: **100.000.000.000 $**
+- Ürün listesi (isim, fiyat ve görsel)
+- Ürün satın alma (Buy) ve satma (Sell) işlemleri
+- Satın alma ve satma işlemlerinde bakiyenin anlık güncellenmesi
+- Bakiye yetersizse **Buy** butonunun pasif olması
+- Üründen hiç alınmamışsa **Sell** butonunun pasif olması
+- Satın alınan ürünlerin alt bölümde listelenmesi:
+  - Ürün adı
+  - Adet bilgisi
+  - Toplam tutar
+- Toplam harcama tutarının gösterilmesi (Receipt)
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+- React
+- Redux Toolkit
+- React Redux
+- Vite
+- JavaScript (ES6)
+- CSS
+
+---
+
+## 📦 Kurulum ve Çalıştırma
+
+Projeyi yerel ortamda çalıştırmak için:
+
+```bash
+npm install
+npm run dev
